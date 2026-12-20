@@ -1,1 +1,1 @@
-# kaplat-ex1_learnning
+# kaplat-ex1_leanning
